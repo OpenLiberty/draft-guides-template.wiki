@@ -39,7 +39,7 @@ How to refer to a code snippet, how to explain the code, project structure that 
 4) User Review - Review and walkthrough by a non-SME (e.g. new user, less experienced person) to ensure the guide works, and that the structure makes sense and is usable
 5) ID Review - Review and editing for language
 6) Pre-publishing Test Review - Review the final version of the guide before publishing, make sure code and guide work perfectly fine
-7) Post-publishing Test Review - Review the published guide on https://openliberty.io/guides/
+7) Post-publishing Test Review - Review the published guide 
 
 For detailed descriptions about reviews: [link](https://github.ibm.com/was-liberty/openliberty-guides-team/wiki/Review-Process-and-Requirements)
 
