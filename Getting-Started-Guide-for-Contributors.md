@@ -16,8 +16,8 @@ OpenLiberty website: https://openliberty.io/guides/
 # Stage 3: Getting familiar with the writing style and principles
 ### Make sure you read the following wiki pages:
 1) General writing style/tone/grammar: [link](https://github.com/OpenLiberty/guides-common/wiki/Writing-style-guidance)
+How to refer to a code snippet, how to explain the code, project structure that you must follow: [link](https://github.com/OpenLiberty/guides-common/wiki/Getting-started)
 2) Template of the guide: [link](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc)
-3) How to refer to a code snippet, how to explain the code, project structure that you must follow: [link](https://github.com/OpenLiberty/guides-common/wiki/Getting-started)
 
 # Stage 4: Detailed steps to start creating a new guide:
 1) _**Researching**_ - When you first receive a new guide topic, first thing to do is researching about it.
