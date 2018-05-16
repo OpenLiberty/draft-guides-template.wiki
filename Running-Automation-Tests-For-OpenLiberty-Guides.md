@@ -8,7 +8,7 @@ Follow the steps in order:
 * Click on `Sync account` at the top right
 * Search for the repository and flick the switch to be `ON`
 * Click on the repository name (i.e. the link) and click on `settings` under `More options` at the top right.
-* Under `Environment Variables`, add `JFROG_TOKEN` and `AKCp5aUF1ju3658vkZX2EYxj76aM8dNgimZW5Pq19ypatpnHWvgL3o1oxUKvDbQinNurcQAnj`in the `name` and `value` fields respectively. Then click on `Add` button at the right. This environment variable contains the api token for accessing the jfrog artifactory link via the request made by the `.travis.yml` file.
+* Under `Environment Variables`, add `JFROG_TOKEN` and `X-JFrog-Art-Api:AKCp5aUF1ju3658vkZX2EYxj76aM8dNgimZW5Pq19ypatpnHWvgL3o1oxUKvDbQinNurcQAnj`in the `name` and `value` fields respectively. Then click on `Add` button at the right. This environment variable contains the api token for accessing the jfrog artifactory link via the request made by the `.travis.yml` file.
 
 3- Set up a cron job:
 * Go to: https://hyc-travisapi-jenkins.swg-devops.com/ and log in with your intranet id.
