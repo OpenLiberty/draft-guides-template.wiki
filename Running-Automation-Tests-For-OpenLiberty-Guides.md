@@ -11,10 +11,7 @@ Follow the steps in order:
 * Under `Environment Variables`, add `JFROG_TOKEN` and `X-JFrog-Art-Api:AKCp5aUF1ju3658vkZX2EYxj76aM8dNgimZW5Pq19ypatpnHWvgL3o1oxUKvDbQinNurcQAnj`in the `name` and `value` fields respectively. Then click on `Add` button at the right. This environment variable contains the api token for accessing the jfrog artifactory link via the request made by the `.travis.yml` file.
 
 3- Set up a cron job:
-* Go to: https://hyc-travisapi-jenkins.swg-devops.com/ and log in with your intranet id.
-* Click on the job called `runTravisBuild` from the list shown at right of the screen.
-* Click on `Configure` from the left column and scroll down to `Build` section
-* Add the slug id of the repo in this format `ownerName%2FrepoName` in the array called `repoNames` of the script (e.g. OpenLiberty%2Fguide-cors). This script is configured to trigger a travis build on the first day of each month. 
+* On the same page under `Cron Jobs`, set branch to `master` and interval to `monthly` then click `Add` button
 
 4- Prevent pull requests to be merged if Travis-CI tests failed:
 * Go to the repository on Github.
