@@ -1,6 +1,6 @@
 Follow the steps in order:
 
-1- Request to add the repository that will be tested to the `Admin` group of OL (https://github.com/orgs/OpenLiberty/teams/static-guide-development/repositories) by contacting Open Liberty administrator(s). 
+1- Request to add the repository that will be tested to the `Admin` group of OL static guide development team (https://github.com/orgs/OpenLiberty/teams/static-guide-development/repositories) by contacting Open Liberty administrator(s). 
                 
 2- Synchronize Travis-CI with Github repositories:
 * Go to www.travis-ci.org and sign in with GitHub credentials 
