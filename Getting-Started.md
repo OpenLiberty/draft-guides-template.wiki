@@ -53,18 +53,18 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 > **C. Writing your guide [README.adoc]**
 > Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
 
-3) _**Opening an issue**_ 
+3) _**Self-Reviewing**_ 
+
+Before proceeding further, you should check off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist).
+
+4) _**Opening an issue**_ 
 
 Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, contact the OpenLiberty team. 
 
-4) _**Signing the license agreement**_ 
+5) _**Signing the license agreement**_ 
 
 You will contribute the guide via a pull request, so you must signoff on the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf). If you are doing this as part of your job you may also wish to get your employer to sign a CCLA [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf). Instructions how to sign and submit these agreements are located at the top of each document.
 
-5) _**Creating a pull request**_ 
+6) _**Creating a pull request**_ 
 
 Once your guide topic is approved by the OpenLiberty team, request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. After we obtain the signed CLA, you are welcome to open a pull request that contains your commits for the guide, and the team will be notified for review. 
-
-# Stage 5: Review process
-
-Before proceeding further, you should check off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist).
