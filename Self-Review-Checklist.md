@@ -7,7 +7,9 @@ Technical Review
 - [ ] Is the overall guide content technically accurate? 
 - [ ] Are examples with the right outcomes provided?
 - [ ] Are examples with the wrong outcomes, if any, provided?
-
+- [ ] Do you add role="no_copy" to listing blocks that shouldn't need to be copied by the user?
+- [ ] Do you have files in the `start` that shouldn't need to be there?
+- [ ] Do you have difference between `start` folder and `finish` folder except for files only need to appear in the `finish` folder?
 
 Instructional Review
 - [ ] Is the guide consistent with template and other guides?
