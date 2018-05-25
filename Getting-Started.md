@@ -30,10 +30,8 @@ The aim is to get the user doing something as quickly as possible. We do this in
 * Make sure the user can run some sample code as soon as possible.
     For example, in the REST guide, the user learns how to write tests for the app after having first run the basic code to see how it works.
 
-Make sure to follow the [Template of the Guide](https://raw.githubusercontent.com/OpenLiberty/guides-common/master/template.adoc).
-
 ### Know the writing styles
-Make sure you read the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-common/wiki/Guidelines-for-Structure-and-Styles)
+Make sure you read the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-template/wiki/Guidelines-for-Structure-and-Styles)
 
 
 # Stage 4: Detailed steps to start creating a new guide:
@@ -51,7 +49,7 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 > Copy of the code from the `finish` directory to the `start` directory. You will now isolate the code that you want the user to focus on and remove them from the `start` directory. This would probably be whichever lines of code are essential to your topic.
 
 > **C. Writing your guide [README.adoc]**
-> Write a guide that follows the `template.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
+> Write a guide that follows the template `README.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
 
 3) _**Self-Reviewing**_ 
 
