@@ -20,17 +20,8 @@ See our OpenLiberty website: https://openliberty.io/guides/
 
 If the guide is introductory, make sure it explains the basic concepts of the technology. Test it out on someone who is new to the technology to make sure you haven't missed anything. Equally, don't include unnecessary information that doesn't help them to learn about the technology - that's just confusing and overwhelming.
 
-### Know the guide structure and template
+### Know the guide structure and the writing styles
 
-The aim is to get the user doing something as quickly as possible. We do this in two ways:
-
-* Provide a `start` directory in the repository.
-    This contains files that the user needs to run the sample code but aren't relevant to the topic of the guide.  When the user has completed all the tasks in the guide text, their project should be identical to the project in the `finish` project.
-
-* Make sure the user can run some sample code as soon as possible.
-    For example, in the REST guide, the user learns how to write tests for the app after having first run the basic code to see how it works.
-
-### Know the writing styles
 Make sure you read the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-template/wiki/Guidelines-for-Structure-and-Styles)
 
 
@@ -53,7 +44,7 @@ Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to y
 
 3) _**Self-Reviewing**_ 
 
-Before proceeding further, you should check off items in this [checklist](https://github.com/OpenLiberty/guides-common/wiki/Review-Checklist).
+Before proceeding further, you should check off items in this [checklist](https://github.com/OpenLiberty/guides-template/wiki/Self-Review-Checklist).
 
 4) _**Opening an issue**_ 
 
