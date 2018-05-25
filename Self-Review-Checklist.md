@@ -1,6 +1,6 @@
 **OL Guide   Checklist**
 
-Code
+Tech
 - [ ] Is the code technically accurate? 
 - [ ] Is the code following the best coding practices?
 - [ ] Is the code following the correct structure?
