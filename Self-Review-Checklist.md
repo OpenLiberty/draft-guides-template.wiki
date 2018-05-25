@@ -1,6 +1,6 @@
 **OL Guide   Checklist**
 
-Technical 
+Code
 - [ ] Is the code technically accurate? 
 - [ ] Is the code following the best coding practices?
 - [ ] Is the code following the correct structure?
@@ -9,7 +9,7 @@ Technical
 - [ ] Are examples with the wrong outcomes, if any, provided?
 
 
-Instructional
+Instruction
 - [ ] Is the guide consistent with template and other guides?
 - [ ] Is the appearance (contents, headings, paragraphs, code snippets, outputs) of the guide on test site accurate? 
 - [ ] Can the repo be cloned with no error?
