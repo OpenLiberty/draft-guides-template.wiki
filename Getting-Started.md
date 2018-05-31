@@ -10,7 +10,7 @@ Welcome to Open Liberty! In order to contribute a guide for Open Liberty, you mu
 
 Use the guides on [openliberty.io](https://openliberty.io/guides/) as examples. 
 
-If you're not sure where to start, try the REST Guide [link](https://openliberty.io/guides/rest-intro.html) followed by the MicroProfile tutorial [link](https://openliberty.io/guides/cdi-intro.html).
+If you're not sure where to start, try the [REST Guide](https://openliberty.io/guides/rest-intro.html) followed by the [MicroProfile tutorial](https://openliberty.io/guides/cdi-intro.html).
 
 # Step 3: Know the structure and style.
 
