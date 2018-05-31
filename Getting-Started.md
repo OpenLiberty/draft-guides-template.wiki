@@ -47,4 +47,3 @@ Take a look at the [Guidelines for Structure and Styles](https://github.com/Open
 
 - You can see your feedback from the `Issues` section in your `draft-guide-{name}` repository in a few days.
 - Follow up with the team's review discussions.
-- Check the [review](https://github.com/OpenLiberty/guides-common/wiki/Review-Process) page for more details.  
