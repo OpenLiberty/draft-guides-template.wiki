@@ -1,62 +1,50 @@
-Welcome to OpenLiberty!
+Welcome to Open Liberty!
 
-# Stage 1: Setting up your computer
+# Step 1: Set up your computer.
 
-1) [Git](https://help.github.com/articles/set-up-git/) - Know the Git Triangular Workflow and make sure it works on your local machine 
-2) [Maven](https://maven.apache.org/index.html) - Install it and know the basics
-3) [Asciidoc](https://asciidoctor.org/) - Install a text editor with the asciidoc compiler plugin, know the syntax
+- Install [Git](https://help.github.com/articles/set-up-git/) and become familiar with the Git triangular workflow.
+- Install and know the basics of [Maven](https://maven.apache.org/index.html).
+- Install a text editor with the [AsciiDoc](https://asciidoctor.org/) compiler plugin and learn the syntax of AsciiDoc.
 
-# Stage 2: Trying out some existing guides (Optional)
-Published guides on openliberty.io are examples that can be referenced.
-See our OpenLiberty website: https://openliberty.io/guides/
+# Step 2 (Optional): Try some existing guides.
 
-### Suggested order: 
-1) REST Guide: [link](https://openliberty.io/guides/rest-intro.html)
-2) MicroProfile Tutorial Series: [link](https://openliberty.io/guides/cdi-intro.html)
+Use the guides on [openliberty.io](https://openliberty.io/guides/) as examples. 
 
-# Stage 3: Getting familiar with the writing style and principles
+If you're not sure where to start, try the REST Guide [link](https://openliberty.io/guides/rest-intro.html) followed by the MicroProfile tutorial [link](https://openliberty.io/guides/cdi-intro.html).
 
-### Know your audience!
+# Step 3: Know the structure and style.
 
-If the guide is introductory, make sure it explains the basic concepts of the technology. Test it out on someone who is new to the technology to make sure you haven't missed anything. Equally, don't include unnecessary information that doesn't help them to learn about the technology - that's just confusing and overwhelming.
+- Know your audience!
 
-### Know the guide structure and the writing styles
+If the guide is introductory, explains the basic concepts of the technology. At the same time, try to avoid overwhelming the reader with too much information. If you're not sure if you've included the correct amount of info, consider asking a new user to try your guide.
 
-Make sure you read the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-template/wiki/Guidelines-for-Structure-and-Styles)
+- Know the guide structure and the writing styles
+
+Take a look at the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-template/wiki/Guidelines-for-Structure-and-Styles)
 
 
-# Stage 4: Detailed steps to start creating a new guide:
+# Step 4: Create a new guide.
 
-1) _**Cloning**_ 
+1. Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to your own workspace.
 
-Clone the [guides-template](https://github.com/OpenLiberty/guides-template) to your own workspace.
+2. Develop your guide in your own workspace.
 
-2) _**Developing**_ 
+> A. Develop code and write tests that are based on the project structure in the [guides-template](https://github.com/OpenLiberty/guides-template). To start, create your project in the `finish` directory. Make a simple application that demonstrates how to use your topic.
 
-> **A. Creating your project [finish]**
-> Develop code and write tests that are based on the project structure in the [guides-template](https://github.com/OpenLiberty/guides-template) in your own workspace. You will start by creating your project in the `finish` directory. This should be a very simple application that demonstrates the use of the topic you chose.
+> B. Copy the code from the `finish` directory to the `start` directory. Then, from the copy in the `start` directory, remove the code that you want the user to focus on.
 
-> **B. Separating your starter code [start]**
-> Copy of the code from the `finish` directory to the `start` directory. You will now isolate the code that you want the user to focus on and remove them from the `start` directory. This would probably be whichever lines of code are essential to your topic.
+> C. Write a guide that follows the `README.adoc` template in the [guides-template](https://github.com/OpenLiberty/guides-template) repository. Introduce and explain the parts of code that you removed during Step B and tell the users where to copy and paste the code. Walk through how to build the `finish` directory, run the tests, and perform any other steps that users need to run your project on their own.
 
-> **C. Writing your guide [README.adoc]**
-> Write a guide that follows the template `README.adoc` in the [guides-template](https://github.com/OpenLiberty/guides-template). This step is when you specifically explain the parts of code that you removed from Step B and explain to the users where to copy and paste the code. It is also where you would walk through how to build the `finish` directory, run the tests etc. for the user to be able to run your project on their own.
+3. Before proceeding further, you should review the [checklist](https://github.com/OpenLiberty/guides-template/wiki/Self-Review-Checklist).
 
-3) _**Self-Reviewing**_ 
+4. Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) repository. Describe the topic you wrote, add a link to the repository that contains the complete draft of your guide, and contact the Open Liberty team.
 
-Before proceeding further, you should check off items in this [checklist](https://github.com/OpenLiberty/guides-template/wiki/Self-Review-Checklist).
+5. You must sign the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf) in order to contribute. If you are writing the guide as part of your job, you might also want your employer to sign a [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf) (CCLA). Instructions for how to sign and submit these agreements are provided in each document.
 
-4) _**Opening an issue**_ 
+6. After the Open Liberty team approves your guide, request to create a draft guide repository. Name your new repository `draft-guide-{_name_}` in the public Open Liberty GitHub repository. After the Open Liberty team obtains the signed CLA, you can open a pull request that contains your commits for the guide, and the team will be notified for review.
 
-Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) that describes the topic you write, add a link that points to the repository which contains your complete draft of your guide, contact the OpenLiberty team. 
+# Step 5: The Open Liberty team will review your guide.
 
-5) _**Signing the license agreement**_ 
-
-You will contribute the guide via a pull request, so you must signoff on the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf). If you are doing this as part of your job you may also wish to get your employer to sign a CCLA [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf). Instructions how to sign and submit these agreements are located at the top of each document.
-
-6) _**Creating a pull request**_ 
-
-Once your guide topic is approved by the OpenLiberty team, request to create a draft guide repo named `draft-guide-{name}` in the public GitHub. After we obtain the signed CLA, you are welcome to open a pull request that contains your commits for the guide, and the team will be notified for review. 
-
-# Stage 5: Follow up review discussions with our team!
-The OpenLiberty team will go through a complete review process for your guide! Please check our [review](https://github.com/OpenLiberty/guides-common/wiki/Review-Process) page for more details.  
+- You can see your feedback from the `Issues` section in your `draft-guide-{_name_}` repository in a few days.
+- Follow up with the team's review discussions.
+- Check the [review](https://github.com/OpenLiberty/guides-common/wiki/Review-Process) page for more details.  
