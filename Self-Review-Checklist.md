@@ -24,5 +24,5 @@ Language Review
 - [ ] Is the abstract clearly described? 
 - [ ] Is the abstract not simply a restatement of the title?
 - [ ] Is active voice used throughout with passive voice kept to a minimum? 
-- [ ] Do words in code phrases include descriptive words after them, such as "the server.xml file" instead of just "server.xml?" 
+- [ ] Do words in code phrases include descriptive words after them, such as "the `server.xml` file" instead of just "the `server.xml`"? 
 - [ ] Is present tense the primary tense used throughout? 
