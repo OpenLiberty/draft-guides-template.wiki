@@ -39,12 +39,12 @@ Take a look at the [Guidelines for Structure and Styles](https://github.com/Open
 
 4. Open a new issue in the [guides-commons](https://github.com/OpenLiberty/guides-common/issues) repository. Describe the topic you wrote, add a link to the repository that contains the complete draft of your guide, and contact the Open Liberty team.
 
-5. You must sign the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf) in order to contribute. If you are writing the guide as part of your job, you might also want your employer to sign a [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf) (CCLA). Instructions for how to sign and submit these agreements are provided in each document.
+5. You must sign the [Individual Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-individual.pdf) (CLA) in order to contribute. If you are writing the guide as part of your job, you might also want your employer to sign a [Corporate Contributor License Agreement](https://github.com/OpenLiberty/open-liberty/blob/master/cla/open-liberty-cla-corporate.pdf) (CCLA). Instructions for how to sign and submit these agreements are provided in each document.
 
-6. After the Open Liberty team approves your guide, request to create a draft guide repository. Name your new repository `draft-guide-{_name_}` in the public Open Liberty GitHub repository. After the Open Liberty team obtains the signed CLA, you can open a pull request that contains your commits for the guide, and the team will be notified for review.
+6. After the Open Liberty team approves your guide, request to create a draft guide repository. Name your new repository `draft-guide-{name}` in the public Open Liberty GitHub repository. After the Open Liberty team obtains the signed CLA, you can open a pull request that contains your commits for the guide, and the team will be notified for review.
 
 # Step 5: The Open Liberty team will review your guide.
 
-- You can see your feedback from the `Issues` section in your `draft-guide-{_name_}` repository in a few days.
+- You can see your feedback from the `Issues` section in your `draft-guide-{name}` repository in a few days.
 - Follow up with the team's review discussions.
 - Check the [review](https://github.com/OpenLiberty/guides-common/wiki/Review-Process) page for more details.  
