@@ -1,4 +1,4 @@
-Welcome to Open Liberty! In order to get started to contribute a guide in Open Liberty, you must follow the following steps.
+Welcome to Open Liberty! In order to contribute a guide for Open Liberty, you must follow the steps in this wiki.
 
 # Step 1: Set up your computer.
 
