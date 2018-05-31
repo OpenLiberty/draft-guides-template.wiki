@@ -20,7 +20,7 @@ If the guide is introductory, explains the basic concepts of the technology. At 
 
 - Know the guide structure and the writing styles
 
-Take a look at the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-template/wiki/Guidelines-for-Structure-and-Styles)
+Take a look at the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/guides-template/wiki/Guidelines-for-Structure-and-Styles).
 
 
 # Step 4: Create a new guide.
