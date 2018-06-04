@@ -1,12 +1,23 @@
-The following are general rules of thumb that will help you write concise, good looking, and well organized guides.
+Follow these guidelines to write concise, well-organized guides.
 
-# Listing blocks (code snippets, output, etc.)
+# Listing blocks 
 
-Put everything in single listing blocks. A new layout is the new works which will make everything look pretty :) Don't worry about extremely long code snippets, it won't be a problem once this new layout is implemented.
+Put code snippets, output, and similar content in single listing blocks. 
+(A new layout is the new works which will make everything look pretty :) Don't worry about extremely long code snippets, it won't be a problem once this new layout is implemented. )
 
-### Things you should not put in listing blocks
+Example:
 
-Never list any utility classes/files/etc. These are meant to help with the main implementation, so there is no need to cover them in detail. Instead, mention that they exist, briefly state what they are used for, and tell the user where they can find them. Add detailed comments into these files so if a user does become curious about them, then they can read these comments for good reference. Example:
+Create the inventory manager class in the `src/main/java/io/openliberty/guides/inventory/InventoryManager.java` file:
+```
+[source, Java]
+----
+include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[tags=**;!copyright;]
+----
+```
+
+Don't list utility classes, files, and content that helps with the main implementation and does not need to be covered in detail. Instead, mention that the content exists, briefly state what it is used for, and tell the users where they can find it. Add comments into these files so users can learn more if they are interested.
+
+Example:
 ```
 Finally, we are giving you two utility components: a `InventoryUtil` 
 class and the `JsonMessages` enum. Both of these can be found under 
@@ -21,16 +32,18 @@ error cases. Currently its only used to build an error JSON whenever a
 particular host does not exist or is not running the `system` service.
 ```
 
-### Styling listing blocks
+### Styling the listing blocks
 
-- Add `role="no_copy"` to listing blocks that shouldn't need to be copied by the user. Example:
+- Add `role="no_copy"` to listing blocks that users don't need to copy. 
+
+Example:
 ```
 [source, role="no_copy"]
 ----
 this is not important
 ----
 ```
-- Don't prepend `$` to the start of all commands in listing blocks. **UNLESS** the command output is also included in the same listing block. Example:
+- Don't add a dollar sign ($) to the start of all commands in listing blocks. **UNLESS** the command output is also included in the same listing block. Example:
 ```
 $ docker ps
 CONTAINER ID        IMAGE               CREATED             STATUS              NAMES
@@ -39,7 +52,7 @@ CONTAINER ID        IMAGE               CREATED             STATUS              
 
 ### Explaining the code
 
-You can refer to pieces of code form your listing block via method names, class names, annotations, etc. If a piece of code cannot be referred to by some general name, then it can be listed again for clarity. However, try to not list pieces of code that are more than 3 lines long.
+You can refer to pieces of code from your listing block with method names, class names, annotations, and more. If you cannot refer to a piece of code by a name, list that part of the code again. However, try not to repeat pieces of code that are more than three lines long.
 
 Where extending a file from an earlier guide, take the following approach:
 1.  Don't include the file in the start directory
