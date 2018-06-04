@@ -242,14 +242,16 @@ finish
 ```
 
 # Writing tests
-- When using the `assertEquals()` method, always define the expected and actual results as separate variable. For example:
+- When you use the `assertEquals()` method, always define the expected and actual results as separate variable. 
+
+Example:
 ```
 int expected = 3;
 int actual = <your code>;
 assertEquals("Message here", expected, actual)
 ```
 
-# Other
-- Don't use \`\` in section headers; ie. don't write "Creating `filename` class" but instead write "Creating filename class"
-- Wrap lines at 100 characters. This is required to maintain readability in editors and on the website.
-- Use 4 spaces instead of tabs for indentation
+# Formatting
+- Format section headers without code phrases. Don't use backquote marks (\`\`) in section headers. For example, instead of writing "Creating a `filename` class", write "Creating a filename class".
+- Wrap lines at 100 characters to maintain readability in editors and on the website.
+- Use 4 spaces instead of tabs for indentation.
