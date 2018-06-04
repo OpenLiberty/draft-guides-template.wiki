@@ -1,5 +1,46 @@
 Follow these guidelines to write concise, well-organized guides.
 
+# Language
+
+### Be concise.
+Edit your first draft to remove redundant information.
+
+Why?
+
+* A long guide is off-putting to even the most eager reader.
+* You're wasting the user's time if they're reading words that don't add to their understanding. They're here to learn, not to read your prose.
+
+### Explain concepts clearly.
+
+Explain unfamiliar concepts. Ask yourself what users wouldn't already know or what might confuse them. 
+
+### Use present tense.
+
+Use the present tense most of the time. Stick with the present tense even if you describe the functioning of code when it's compiled, but it's not strictly compiled yet.
+
+Other tenses, such as the future tense and the past perfect tense, add extra words, such as "will" or "had," into your sentences. Tenses other than the present can make your sentences longer and difficult to read.
+
+### Use active voice.
+
+Write primarily in active voice. Make the subjects of your sentences perform the actions instead of being acted upon. Passive sentences are often longer and harder to read and understand. They might also hide the actual actor of the sentence. 
+
+Example:
+
+* Active voice: Implement the @GET annotated methods:
+* Passive voice: The @GET annotated methods are implemented in the following code:
+
+### Use second person pronouns; limit first person pronouns.
+
+Avoid using first person pronouns like 'we' and 'I' in guides. First person pronouns are generally unnecessary, and their identity is unclear.
+
+Use "you" to refer to the reader, but this pronoun can also be unnecessary. For example, when giving instructions, state them in the imperative, such as, "Upload the file." The pronoun "you" is implied.
+
+
+### Use common contractions.
+
+Use common contractions, such as "it's," to make your writing more conversational, but don't use clumsy contractions, such as  "wouldn't". Try not to use "Let's", because you want to limit the first person pronoun "us".
+
+
 # Listing blocks 
 
 Put code snippets, output, and similar content in single listing blocks. 
@@ -43,7 +84,9 @@ Example:
 this is not important
 ----
 ```
-- Don't add a dollar sign ($) to the start of all commands in listing blocks. **UNLESS** the command output is also included in the same listing block. Example:
+- Don't add a dollar sign ($) to the start of all commands in listing blocks， **unless** the command output is also included in the same listing block. 
+
+Example:
 ```
 $ docker ps
 CONTAINER ID        IMAGE               CREATED             STATUS              NAMES
@@ -54,92 +97,13 @@ CONTAINER ID        IMAGE               CREATED             STATUS              
 
 You can refer to pieces of code from your listing block with method names, class names, annotations, and more. If you cannot refer to a piece of code by a name, list that part of the code again. However, try not to repeat pieces of code that are more than three lines long.
 
-Where extending a file from an earlier guide, take the following approach:
-1.  Don't include the file in the start directory
-2.  Provide the whole file in the guide instructions
-3.  Instruct the reader to create the file in the start directory
-4.  Only describe the pieces relevant to the guide
-5.  Reference the guide where the rest of the code is described
+If you extend a file from an earlier guide, follow this approach and take a look at the example.
+-  Don't include the file in the start directory.
+-  Provide the whole file in the guide instructions.
+-  Instruct the reader to create the file in the start directory.
+-  Describe only the pieces of the file that are relevant to the current guide.
+-  Reference the guide where the rest of the code is described.
 
-Example:
-```
-Create the JAX-RS resource class in the src/main/java/io/openliberty/guides/rest/PropertiesResource.java file:
-```
-
-# Language
-
-### Conciseness
-Edit. Edit. Edit. Whatever you write first will always include redundant words, sentences, or even paragraphs. So edit it down.
-
-Why?
-
-* A long guide is off-putting to even the most eager reader.
-* You're wasting the user's time if they're reading words that don't add to their understanding. They're here to learn, not to read your prose.
-
-### Explain concepts clearly (but concisely)
-
-Explain any concepts that are the target audience (specific to the guide) is unlikely to understand already. This is one of the hardest parts. After you've removed all the redundant words, consider whether anything actually needs explaining more.
-
-### Tense
-
-Use the present tense almost all the time (including describing the functioning of some code when it's compiled, even though it's not strictly compiled yet). Only use the future tense when something is literally in the future when reading the guide.
-
-Why?
-
-The future tense (in English, at least) makes for clumsy, cluttered sentences ("When you click the button, the UI will turn green." means the same as "When you click the button, the UI turns green." but using more words). More importantly, it can make more complex sentences harder to read and understand.
-
-Example:
-
-* Yes: The test class uses the properties to get the application details
-* No: The test class will use the properties to get the application details
-* Yes: You will learn how to build and test a simple REST service.
-
-### Voice (active vs passive)
-
-Write in an 'active voice'. Don't write like you were taught to write science reports at school.
-
-Why?
-
-Passive sentences are often harder to read and understand. They're also often longer (see 'Conciseness').
-
-Example:
-
-* Yes: Implement the @GET annotated methods:
-* No: The @GET annotated methods are implemented in the following code:
-
-### Pronouns
-
-Avoid using 'we' and 'I' in guides. Use 'you' when necessary but don't overdo it.
-
-Why?
-
-It's generally not clear who 'we' and 'I' are. In a blog post, which is more personal, it's clear who the author is. Even though we're writing the guides to be more conversational than normal doc, 'we' and 'I' often isn't necessary. Also, sentences with 'we' and 'I' in them tend to be a bit longer and don't say as much  (see 'Conciseness').
-
-Examples:
-
-* Yes: The fastest way to work through this guide is to clone the git repository and use the starting project that is provided in the start directory.
-* No: We have provided some files for you to make this tutorial easier to consume so clone the git repository and...
-
-
-### Contractions
-
-Use common contractions (e.g. it's) but don't use weird, clumsy ones (e.g. wouldn't've).
-
-Why?
-
-It makes the writing more conversational and less dry. "Let's" can make the text more sympathetic but use it sparingly because it could just be patronising if used a lot.
-
-Examples:
-Using "let's" good:
-```
-Let's break this down...
-```
-
-Using "let's" bad:
-```
-Let's implement the <class> class.... Next, let's implement 
-the <class> class... Finally, let's implement ...
-```
 
 # Project structure
 1. Main build file (`pom.xml`, `gradle.build`) in the guide root directory.
