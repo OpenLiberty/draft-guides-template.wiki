@@ -106,13 +106,21 @@ If you extend a file from an earlier guide, follow this approach and take a look
 
 
 # Project structure
-1. Main build file (`pom.xml`, `gradle.build`) in the guide root directory.
-2. Each module is to be under its own directory under `src/io/openliberty/guides/`. For example, `src/io/openliberty/guides/inventory`.
-3. A common directory `src/io/openliberty/guides/common` is to be used to keep any common files for all modules.
-4. Continuing from (3), each module may overwrite the common files under the `common` directory or have its own utility files. These must be stored under the `util` directory under the module directory; ie. `src/io/openliberty/guides/inventory/util`.
-5. Create all the directories for the user but **NOT** the files. In order for git to track empty directories, place an empty file into them called `.gitkeep`
 
-Example:
+Include the following files and directories in your guide repository:
+
+- The `start` directory contains the starting point of the guide with all the base code that the user needs. This directory can include the base application and any utility components.
+- The `finish` directory contains the finished application and the code for the application that the user will build. Ensure that a user can go into this directory and execute a build without any failures.
+- The `README.adoc` file (your guide in AsciiDoc).
+- The `LICENSE` file contains the license agreement for the guide.
+
+Include these additional files and directory if they are necessary.
+
+- Add the `.gitignore` in the root of the repository.
+- Add the `.gitkeep` in each directory that is meant to be empty.
+- Add the `resources` directory in the root of the repository to store any images or other resources that are needed to compile the AsciiDoc.
+
+Organize your `finish` directory structure like the example: 
 ```
 finish
 ├── pom.xml
@@ -152,19 +160,12 @@ finish
                                 └── EndpointTest.java
 ```
 
-# What to commit
-The guide repository must contain (at least) the following files/directories:
-- `start` directory containing the starting point of the guide with all the base code the user needs. This may include the base application, any utility components, etc.
-- `finish` directory containing the finished application/what the user will build. A user must be able to go into this directory and execute a build without any failures.
-- `README.adoc` file (this is your actual guide asciidoc).
-- `LICENCE` file.
+- Create the main build file, such as a `pom.xml` file or a `gradle.build` file, in the root of the `finish` directory.
+- Place each module in its own directory in the `src/io/openliberty/guides/` directory so that it resembles `src/io/openliberty/guides/{module_name}`. Ex) `src/io/openliberty/guides/inventory`
+- Use the `src/io/openliberty/guides/common` common directory to keep any common files for all modules.
+- Each module can either overwrite the common files in the common directory or include its own utility files. Store these files in the util directory in the `src/io/openliberty/guides/{module_name}/util` module directory or in another similar directory. Ex) `src/io/openliberty/guides/inventory/util`.
 
-Additional things:
-- `.gitignore` if necessary should be in the root of the repository.
-- `.gitkeep` if necessary should be in each directory that is meant to be empty.
-- `resources` directory if necessary should be placed in the root of the repository to store any images or other resources that are needed to compile the asciidoc.
-
-Example of `start` directory:
+Organize your `start` directory structure like the example: 
 ```
 start
 ├── pom.xml
@@ -201,45 +202,8 @@ start
                                 └── .gitkeep
 ```
 
-Example of `finish` directory:
-```
-finish
-├── pom.xml
-└── src
-    ├── main
-    │   ├── java
-    │   │   └── io
-    │   │       └── openliberty
-    │   │           └── guides
-    │   │               ├── common
-    │   │               │   └── JsonMessages.java
-    │   │               ├── inventory
-    │   │               │   ├── InventoryApplication.java
-    │   │               │   ├── InventoryManager.java
-    │   │               │   ├── InventoryResource.java
-    │   │               │   └── util
-    │   │               │       └── InventoryUtil.java
-    │   │               └── system
-    │   │                   ├── PropertiesResource.java
-    │   │                   └── SystemApplication.java
-    │   ├── liberty
-    │   │   └── config
-    │   │       └── server.xml
-    │   └── webapp
-    │       ├── META-INF
-    │       │   └── MANIFEST.MF
-    │       ├── WEB-INF
-    │       │   └── web.xml
-    │       └── index.html
-    └── test
-        └── java
-            └── it
-                └── io
-                    └── openliberty
-                        └── guides
-                            └── inventory
-                                └── EndpointTest.java
-```
+- Create all the directories for the user, but do **NOT** create the files that you want the user to add. To enable Git to track empty directories, place an empty `.gitkeep` file into those directories.
+
 
 # Writing tests
 - When you use the `assertEquals()` method, always define the expected and actual results as separate variable. 
