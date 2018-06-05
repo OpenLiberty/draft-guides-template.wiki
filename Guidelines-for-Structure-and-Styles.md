@@ -161,9 +161,11 @@ finish
 ```
 
 - Create the main build file, such as a `pom.xml` file or a `gradle.build` file, in the root of the `finish` directory.
-- Place each module in its own directory in the `src/io/openliberty/guides/` directory so that it resembles `src/io/openliberty/guides/{module_name}`. Ex) `src/io/openliberty/guides/inventory`
+- Place each module in its own directory in the `src/io/openliberty/guides/` directory so that it resembles `src/io/openliberty/guides/{module_name}`. 
+Ex)`src/io/openliberty/guides/inventory`
 - Use the `src/io/openliberty/guides/common` common directory to keep any common files for all modules.
-- Each module can either overwrite the common files in the common directory or include its own utility files. Store these files in the util directory in the `src/io/openliberty/guides/{module_name}/util` module directory or in another similar directory. Ex) `src/io/openliberty/guides/inventory/util`.
+- Each module can either overwrite the common files in the common directory or include its own utility files. Store these files in the util directory in the `src/io/openliberty/guides/{module_name}/util` module directory or in another similar directory. 
+Ex)`src/io/openliberty/guides/inventory/util`
 
 Organize your `start` directory structure like the example: 
 ```
@@ -202,7 +204,8 @@ start
                                 └── .gitkeep
 ```
 
-- Create all the directories for the user, but do **NOT** create the files that you want the user to add. To enable Git to track empty directories, place an empty `.gitkeep` file into those directories.
+- Create all the directories for the user, but do **NOT** create the files that you want the user to add. 
+- To enable Git to track empty directories, place an empty `.gitkeep` file into those directories.
 
 
 # Writing tests
