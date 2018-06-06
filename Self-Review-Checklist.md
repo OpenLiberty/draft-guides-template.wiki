@@ -2,8 +2,8 @@ Open Liberty guide self-review checklist
 
 Technical review
 - [ ] Is the code technically accurate? 
-- [ ] Is the code following the best coding practices?
-- [ ] Is the code following the correct structure?
+- [ ] Is the code following the best [coding practices](https://www.ibm.com/developerworks/library/j-perry-writing-good-java-code/index.html)?
+- [ ] Is the code following the correct structure in the [Guidelines for Structure and Styles] (https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles)?
 - [ ] Is the code formatted with 100-character line limit?
 - [ ] Can you clone the repository without any errors?
 - [ ] Can you run the `finish` directory with no error?
@@ -17,7 +17,7 @@ Instructional review
 - [ ] Is the guide consistent with the template in the drafts-guides-template and other guides?
 - [ ] Does the guide build as intended on the test site? (contents, headings, paragraphs, code snippets, outputs)
 - [ ] Is `role="no copy"` included with listing blocks that the user doesn't need to copy?
-- [ ] Are the guide page properties defined correctly? ex) page-duration, page-releasedate, page-description, page-tags, page-related-guides
+- [ ] Are the guide page properties defined correctly? e.g. page-duration, page-releasedate, page-description, page-tags, page-related-guides
 
 Language review
 - [ ] Is the guide free of typos and grammar errors? 
