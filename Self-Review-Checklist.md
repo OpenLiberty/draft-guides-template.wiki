@@ -3,7 +3,7 @@ Open Liberty guide self-review checklist
 Technical review
 - [ ] Is the code technically accurate? 
 - [ ] Is the code following the best [coding practices](https://www.ibm.com/developerworks/library/j-perry-writing-good-java-code/index.html)?
-- [ ] Is the code following the correct structure in the [Guidelines for Structure and Styles] (https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles)?
+- [ ] Is the code following the correct structure in the [Guidelines for Structure and Styles](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles) ?
 - [ ] Is the code formatted with 100-character line limit?
 - [ ] Can you clone the repository without any errors?
 - [ ] Can you run the `finish` directory with no error?
