@@ -220,5 +220,5 @@ assertEquals("Message here", expected, actual)
 
 # Formatting
 - Format section headers without code phrases. Don't use backquote marks (\`\`) in section headers. For example, instead of writing "Creating a `filename` class", write "Creating a filename class".
-- Wrap lines at 100 characters to maintain readability in editors and on the website.
+- Wrap lines at 88 characters to maintain readability in editors and on the website.
 - Use 4 spaces instead of tabs for indentation.
