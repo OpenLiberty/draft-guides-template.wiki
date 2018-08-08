@@ -215,7 +215,7 @@ Example:
 ```
 int expected = 3;
 int actual = <your code>;
-assertEquals("Message here", expected, actual)
+assertEquals("Message here", expected, actual);
 ```
 
 # Formatting
