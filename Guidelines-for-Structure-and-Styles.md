@@ -40,17 +40,20 @@ Use "you" to refer to the reader, but this pronoun can also be unnecessary. For 
 
 Use common contractions, such as "it's," to make your writing more conversational, but don't use clumsy contractions, such as  "wouldn't". Try not to use "Let's", because you want to limit the first person pronoun "us".
 
-
-# Listing blocks 
-
-Put code snippets, output, and similar content in single listing blocks. 
-(A new layout is the new works which will make everything look pretty :) Don't worry about extremely long code snippets, it won't be a problem once this new layout is implemented. )
+# Code column
+The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands should be included as a code column. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
+```
+Filename 
+[source, Java, linenums, role='code_column'] 
+---- 
+include::file 
+---- 
+```
 
 Example:
-
-Create the inventory manager class in the `src/main/java/io/openliberty/guides/inventory/InventoryManager.java` file:
 ```
-[source, Java]
+InventoryManager.java
+[source, Java, linenums, role='code_column']
 ----
 include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[tags=**;!copyright;]
 ----
@@ -72,6 +75,146 @@ more information about its methods.
 error cases. Currently its only used to build an error JSON whenever a 
 particular host does not exist or is not running the `system` service.
 ```
+
+## Code command
+
+A code command is an action arrow that will indicate to readers that they need to make an action with a file. There are three types of action arrows: Create, Replace and Update.
+
+1. **Create**
+
+In the case where you are asking readers to create the file, make sure the file path to where they are supposed to create the file is already created in your start directory. 
+The format to ask readers to create a file is the following:
+- For a Java class:
+```
+[role="code_command", subs="quotes"] 
+---- 
+#Create this `filename` class#.
+`src/main/...filename`
+---- 
+```
+- or if your file isn't a Java class:
+```
+[role="code_command", subs="quotes"] 
+---- 
+#Create this `file`#.
+`src/main/...filename`
+---- 
+```
+
+2. **Replace**
+
+In the case where you are asking readers to replace a file, make sure you describe the changes that are made in the file in the paragraph below your action arrow. We ask users to replace a file when there are major changes introduced in an existing file. 
+The format to ask readers to replace a file is the following:
+```
+[role="code_command", subs="quotes"] 
+---- 
+#Replace this `filename` class#.
+`src/main/...filename`
+---- 
+```
+
+3. **Update**
+
+We ask users to update a file when there are minor changes introduced to an existing file and when they might need change certain lines of code multiple times and we don't want to include multiple versions of the file in the guide. This action arrow will be able to highlight lines of code in the file that the reader is updating and will include a text section below it that gives the details on the exact changes the reader will be making.
+
+For example in the opentracing guide, we ask users to disable and enable Tracing on a method:
+https://openliberty.io/guides/microprofile-opentracing.html#enabling-explicit-distributed-tracing
+
+The format to ask readers to update a file is the following:
+```
+[role="code_command hotspot=1-2", subs="quotes"] 
+---- 
+#Update this `filename` class#.
+`src/main/...filename`
+---- 
+[role="edit_command_text"]
+Specific instructions on how to update the file with [hotspot=1-2]`sections` hotspotted.
+```
+
+## Hotspots
+Hotspots are used to highlight parts of the code when describing the code to readers and also for referencing code files. 
+
+To reference an entire file, use [hotspot] before a backticked word.
+Example:
+```
+Take a look at your [hotspot]`pom.xml`.
+```
+
+To reference a few lines of code, use [hotspot=start-finish] before a backticked word. Where start and finish are the line numbers of the code file.
+Example:
+```
+The [hotspot=33-36]`list()` methods lists the contents of the bucket.
+```
+
+To reference a few lines of code that are non-consecutive, use [hotspot=start-finish hotspot=start-finish..] before a backticked word.
+Example:
+```
+The [hotspot=1 hotspot=4 hotspot=7]`@Test` annotation indicates which methods are tests.
+```
+
+## Commands
+If there are any commands that you want to ask the reader to run in the command prompt, include them in the following format:
+```
+[role='command']
+command
+```
+Example:
+```
+[role='command']
+----
+git clone https://github.com/openliberty/guide-docker.git
+cd guide-docker
+----
+```
+
+Also be sure to add `[role='command']` in front of any sections that you include from guide-commons because they may have commands in them.
+Example:
+```
+[role='command']
+include::{common-includes}/gitclone.adoc[]
+```
+
+## XML Elements
+Any mentions of xml elements should be updated to the format below:
+```
+This `<element/>` does so on...
+```
+
+## Links
+Links that have titles and are meant to be visited must be hyperlinked.
+Example:
+```
+http://website.com[Website Title]
+```
+
+Links that are being described but do not need to be clickable can be made unclickable with a backslash:
+```
+This test case makes a GET request to the \http://localhost:9080 URL.
+You will then visit the \http://localhost:9080/{YOUR_NAME} URL.
+```
+
+- localhost links that are meant to be clicked can remain in their original format
+
+# Listing blocks 
+
+Put outputs and similar content in single listing blocks. 
+
+Example:
+You should see information about the Gradle installation similar to this example:
+```
+------------------------------------------------------------
+Gradle 4.1
+------------------------------------------------------------
+
+Build time:   2017-08-07 14:38:48 UTC
+Revision:     941559e020f6c357ebb08d5c67acdb858a3defc2
+
+Groovy:       2.4.11
+Ant:          Apache Ant(TM) Version 1.9.6 compiled on June 29 2015
+JVM:          1.8.0_144 (Oracle Corporation 25.144-b01)
+OS:           Mac OS X 10.12.6 x86_64
+```
+
 
 ### Styling the listing blocks
 
