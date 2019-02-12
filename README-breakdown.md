@@ -44,5 +44,5 @@
 * The SEO description for the guide 
 
 `:guide-author: Open Liberty`
-*The default of the author value is Open Liberty but if you are a non-IBM contributor you would put your name here.
+* The default of the author value is Open Liberty but if you are a non-IBM contributor you would put your name here.
 
