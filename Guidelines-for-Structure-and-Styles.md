@@ -40,8 +40,21 @@ Use "you" to refer to the reader, but this pronoun can also be unnecessary. For 
 
 Use common contractions, such as "it's," to make your writing more conversational, but don't use clumsy contractions, such as  "wouldn't". Try not to use "Let's", because you want to limit the first person pronoun "us".
 
+## Two types of guides
+There are two types of guides: single pane and multipane. Single pane guides are for guides that don't have any code. Multipane guides are guides that contain code. This can be determined by setting the following in the guide-attribution:
+
+**Single pane**
+```
+:page-layout: guide
+```
+
+**Multipane**
+```
+:page-layout: guide-multipane
+```
+
 # Code column
-The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands should be included as a code column. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
+The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands should be included as a code column in that subsection. The hotspots and code commands will not be pointed to anything if the code column "include" isn't put in the same subsection as these commands. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
 ```
 Filename 
 [source, Java, linenums, role='code_column'] 
@@ -88,16 +101,28 @@ The format to ask readers to create a file is the following:
 ```
 [role="code_command", subs="quotes"] 
 ---- 
-#Create this `filename` class#.
+#Create this `filename` class.#
 `src/main/...filename`
+---- 
+
+Filename 
+[source, Java, linenums, role='code_column'] 
+---- 
+include::file 
 ---- 
 ```
 - or if your file isn't a Java class:
 ```
 [role="code_command", subs="quotes"] 
 ---- 
-#Create this `file`#.
+#Create this `file`.#
 `src/main/...filename`
+---- 
+
+Filename 
+[source, Java, linenums, role='code_column'] 
+---- 
+include::file 
 ---- 
 ```
 
@@ -108,8 +133,14 @@ The format to ask readers to replace a file is the following:
 ```
 [role="code_command", subs="quotes"] 
 ---- 
-#Replace this `filename` class#.
+#Replace this `filename` class.#
 `src/main/...filename`
+---- 
+
+Filename 
+[source, Java, linenums, role='code_column'] 
+---- 
+include::file 
 ---- 
 ```
 
@@ -124,32 +155,56 @@ The format to ask readers to update a file is the following:
 ```
 [role="code_command hotspot=1-2", subs="quotes"] 
 ---- 
-#Update this `filename` class#.
+#Update this `filename` class.#
 `src/main/...filename`
 ---- 
 [role="edit_command_text"]
 Specific instructions on how to update the file with [hotspot=1-2]`sections` hotspotted.
+
+Filename 
+[source, Java, linenums, role='code_column'] 
+---- 
+include::file 
+---- 
 ```
 
 ## Hotspots
 Hotspots are used to highlight parts of the code when describing the code to readers and also for referencing code files. 
 
-To reference an entire file, use [hotspot] before a backticked word.
+To reference an entire file, use `[hotspot]` before a backticked word.
 Example:
 ```
 Take a look at your [hotspot]`pom.xml`.
 ```
 
-To reference a few lines of code, use [hotspot=start-finish] before a backticked word. Where start and finish are the line numbers of the code file.
+To reference a few lines of code, use `[hotspot=start-finish]` before a backticked word. Where start and finish are the line numbers of the code file.
 Example:
 ```
 The [hotspot=33-36]`list()` methods lists the contents of the bucket.
 ```
 
-To reference a few lines of code that are non-consecutive, use [hotspot=start-finish hotspot=start-finish..] before a backticked word.
+To reference a few lines of code that are non-consecutive, use `[hotspot=start-finish hotspot=start-finish..]` before a backticked word.
 Example:
 ```
 The [hotspot=1 hotspot=4 hotspot=7]`@Test` annotation indicates which methods are tests.
+```
+
+If there are multiple files in one subsection, you have to specify which file you are referring to when hotspotting. Use `file=x` where `x` is the priority in which the file was included in the subsection starting at 0.
+Example:
+```
+The [hotspot=12-35 file=0]`Filename` class communicates with [hotspot=12-48 file=1]`Filename2` class.
+
+Filename 
+[source, Java, linenums, role='code_column'] 
+---- 
+include::file 
+---- 
+
+Filename2
+[source, Java, linenums, role='code_column'] 
+---- 
+include::file 
+---- 
 ```
 
 ## Commands
@@ -193,7 +248,16 @@ This test case makes a GET request to the \http://localhost:9080 URL.
 You will then visit the \http://localhost:9080/{YOUR_NAME} URL.
 ```
 
-- localhost links that are meant to be clicked can remain in their original format
+Links must be opened in a new tab, this can be accomplished with `^`.
+Example:
+```
+URL[URL_Title^]
+```
+or
+```
+URL[^]
+```
+
 
 # Listing blocks 
 
