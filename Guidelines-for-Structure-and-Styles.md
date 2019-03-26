@@ -1,4 +1,4 @@
-# Table of Contents  
+## Contents 
 - [Language](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#language)
 - [Types of Guides](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#two-types-of-guides)
 
