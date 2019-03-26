@@ -1,8 +1,6 @@
 Follow these guidelines to write concise, well-organized guides.
 
 # Language
-***
-
 
 ### Be concise.
 Edit your first draft to remove redundant information.
