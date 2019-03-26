@@ -1,6 +1,26 @@
-Follow these guidelines to write concise, well-organized guides.
+##### Table of Contents  
+- [Language](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#language)
+- [Types of Guides](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#two-types-of-guides)
 
-# Language
+- [Multipane Specifics](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#multipane-specifics)
+
+  - [Code Column](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#code-column)
+
+  - [Code Command](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#code-command)
+
+  - [Hotspots](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#hotspots)
+
+  - [Commands](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#commands)
+
+- [XML Elements](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#xml-elements)
+- [Listing Blocks](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#listing-blocks)
+- [Project Structure](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#project-structure)
+- [Writing Tests](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#writing-tests)
+- [Formatting](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#formatting)
+
+Follow these guidelines to write concise, well-organized guides.
+<a name="language"/>
+## Language
 
 ### Be concise.
 Edit your first draft to remove redundant information.
@@ -40,7 +60,8 @@ Use "you" to refer to the reader, but this pronoun can also be unnecessary. For 
 
 Use common contractions, such as "it's," to make your writing more conversational, but don't use clumsy contractions, such as  "wouldn't". Try not to use "Let's", because you want to limit the first person pronoun "us".
 
-## Two types of guides
+<a name="typesofguides"/>
+## Types of guides
 There are two types of guides: single pane and multipane. Single pane guides are for guides that don't have any code. Multipane guides are guides that contain code. This can be determined by setting the following in the guide-attribution:
 
 **Single pane**
@@ -52,8 +73,8 @@ There are two types of guides: single pane and multipane. Single pane guides are
 ```
 :page-layout: guide-multipane
 ```
-
-# Code column
+# Multipane Specifics
+## Code column
 The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands should be included as a code column in that subsection. The hotspots and code commands will not be pointed to anything if the code column "include" isn't put in the same subsection as these commands. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
 ```
 Filename 
