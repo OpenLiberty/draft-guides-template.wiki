@@ -241,6 +241,9 @@ include::file
 ---- 
 ```
 
+On the site, it would look like:
+![](https://user-images.githubusercontent.com/18709242/55078699-18da5880-5071-11e9-8f38-2f54447cd277.png)
+
 ## Commands
 If there are any commands that you want to ask the reader to run in the command prompt, include them in the following format:
 ```
@@ -262,6 +265,8 @@ Example:
 [role='command']
 include::{common-includes}/gitclone.adoc[]
 ```
+On the site, it would look like:
+![](https://user-images.githubusercontent.com/18709242/55085820-af147b80-507d-11e9-985d-6e20cc2a1d54.png)
 
 ## XML Elements
 Any mentions of xml elements should be updated to the format below:
