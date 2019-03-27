@@ -93,6 +93,9 @@ InventoryManager.java
 include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[tags=**;!copyright;]
 ----
 ```
+On the site, it would look like:
+
+![](https://user-images.githubusercontent.com/18709242/55076786-aebfb480-506c-11e9-8d65-845e639dac26.png)
 
 Don't list utility classes, files, and content that helps with the main implementation and does not need to be covered in detail. Instead, mention that the content exists, briefly state what it is used for, and tell the users where they can find it. Add comments into these files so users can learn more if they are interested.
 
@@ -148,6 +151,9 @@ include::file
 ---- 
 ```
 
+On the site, it would look like:
+![](https://user-images.githubusercontent.com/18709242/55076952-09591080-506d-11e9-9fa0-d50b752441e0.png)
+
 2. **Replace**
 
 In the case where you are asking readers to replace a file, make sure you describe the changes that are made in the file in the paragraph below your action arrow. We ask users to replace a file when there are major changes introduced in an existing file. 
@@ -165,6 +171,9 @@ Filename
 include::file 
 ---- 
 ```
+
+On the site, it would look like:
+![](https://user-images.githubusercontent.com/18709242/55077125-5d63f500-506d-11e9-9a73-601bc1d06318.png)
 
 3. **Update**
 
@@ -189,6 +198,9 @@ Filename
 include::file 
 ---- 
 ```
+
+On the site, it would look like:
+![](https://user-images.githubusercontent.com/18709242/55078428-876ae680-5070-11e9-8399-078d6b97910b.png)
 
 ## Hotspots
 Hotspots are used to highlight parts of the code when describing the code to readers and also for referencing code files. 
