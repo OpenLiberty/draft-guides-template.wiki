@@ -1,7 +1,7 @@
 # Contents
 Follow these guidelines to write concise, well-organized guides.
 - [Language](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#language)
-- [Types of Guides](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#two-types-of-guides)
+- [Types of Guides](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#Types-of-guides)
 
 - [Multipane Specifics](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#multipane-specifics)
 
@@ -61,7 +61,7 @@ Use "you" to refer to the reader, but this pronoun can also be unnecessary. For 
 
 Use common contractions, such as "it's," to make your writing more conversational, but don't use clumsy contractions, such as  "wouldn't". Try not to use "Let's", because you want to limit the first person pronoun "us".
 
-<a name="typesofguides"/>
+
 ## Types of guides
 There are two types of guides: single pane and multipane. Single pane guides are for guides that don't have any code. Multipane guides are guides that contain code. This can be determined by setting the following in the guide-attribution:
 
