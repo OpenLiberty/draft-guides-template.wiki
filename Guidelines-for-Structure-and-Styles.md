@@ -62,7 +62,7 @@ Use "you" to refer to the reader, but this pronoun can also be unnecessary. For 
 Use common contractions, such as "it's," to make your writing more conversational, but don't use clumsy contractions, such as  "wouldn't". Try not to use "Let's", because you want to limit the first person pronoun "us".
 
 
-## Types of guides
+# Types of guides
 There are two types of guides: single pane and multipane. Single pane guides are for guides that don't have any code. Multipane guides are guides that contain code. This can be determined by setting the following in the guide-attribution:
 
 **Single pane**
@@ -76,7 +76,7 @@ There are two types of guides: single pane and multipane. Single pane guides are
 ```
 # Multipane Specifics
 ## Code column
-The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands are included as a code column. The hotspots and code commands will not be pointed to anything if the code column "include" isn't put in the same subsection as these commands. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
+The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands are included as a code column. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
 ```
 Filename 
 [source, Java, linenums, role='code_column'] 
@@ -145,9 +145,9 @@ include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!
 ---- 
 
 Filename 
-[source, Java, linenums, role='code_column'] 
+[source, text, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 
 ---- 
 ```
