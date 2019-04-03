@@ -140,12 +140,12 @@ include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!
 ```
 [role="code_command", subs="quotes"] 
 ---- 
-#Create this `file`.#
+#Create this `filename` configuration file.#
 `src/main/...filename`
 ---- 
 
 Filename 
-[source, text, linenums, role='code_column'] 
+[source, XML, linenums, role='code_column'] 
 ---- 
 include::finish/src/main/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 
@@ -299,7 +299,7 @@ URL[^]
 ```
 
 
-# Listing blocks 
+# Listing Blocks 
 
 Put outputs and similar content in single listing blocks. 
 
@@ -352,7 +352,7 @@ If you extend a file from an earlier guide, follow this approach and take a look
 -  Reference the guide where the rest of the code is described.
 
 
-# Project structure
+# Project Structure
 
 Include the following files and directories in your guide repository:
 
@@ -455,7 +455,7 @@ start
 - To enable Git to track empty directories, place an empty `.gitkeep` file into those directories.
 
 
-# Writing tests
+# Writing Tests
 - When you use the `assertEquals()` method, always define the expected and actual results as separate variable. 
 
 Example:
