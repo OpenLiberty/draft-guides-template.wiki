@@ -21,7 +21,7 @@ Follow these guidelines to write concise, well-organized guides.
 
 ***
 
-## Language
+# Language
 
 ### Be concise.
 Edit your first draft to remove redundant information.
@@ -269,7 +269,7 @@ include::{common-includes}/gitclone.adoc[]
 On the site, it would look like:
 ![](https://user-images.githubusercontent.com/18709242/55085820-af147b80-507d-11e9-985d-6e20cc2a1d54.png)
 
-## XML Elements
+# XML Elements
 Any mentions of xml elements should be updated to the format below:
 ```
 This `<element/>` does so on...
