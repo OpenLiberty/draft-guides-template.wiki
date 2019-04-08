@@ -78,7 +78,7 @@ There are two types of guides: single pane and multipane. Single pane guides are
 ## Code column
 The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands are included as a code column. You must also include `linenums` in order for the code column to appear. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
 ```
-Filename 
+Filename
 [source, Java, linenums, role='code_column'] 
 ---- 
 include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
@@ -140,14 +140,14 @@ include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!
 ```
 [role="code_command", subs="quotes"] 
 ---- 
-#Create this `filename` configuration file.#
-`src/main/...filename`
+#Create this `Filename` configuration file.#
+`src/main/.../Filename`
 ---- 
 
 Filename 
 [source, XML, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/.../Filename[tags=**;]
 
 ---- 
 ```
