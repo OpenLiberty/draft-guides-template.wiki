@@ -126,8 +126,8 @@ The format to ask readers to create a file is the following:
 ```
 [role="code_command", subs="quotes"] 
 ---- 
-#Create this `filename` class.#
-`src/main/...filename`
+#Create this `Filename` class.#
+`src/main/.../Filename`
 ---- 
 
 Filename 
@@ -162,8 +162,8 @@ The format to ask readers to replace a file is the following:
 ```
 [role="code_command", subs="quotes"] 
 ---- 
-#Replace this `filename` class.#
-`src/main/...filename`
+#Replace this `Filename` class.#
+`src/main/.../Filename`
 ---- 
 
 Filename 
@@ -187,8 +187,8 @@ The format to ask readers to update a file is the following:
 ```
 [role="code_command hotspot=1-2", subs="quotes"] 
 ---- 
-#Update this `filename` class.#
-`src/main/...filename`
+#Update this `Filename` class.#
+`src/main/.../Filename`
 ---- 
 [role="edit_command_text"]
 Specific instructions on how to update the file with [hotspot=1-2]`sections` hotspotted.
