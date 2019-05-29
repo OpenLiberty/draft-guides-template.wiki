@@ -212,16 +212,67 @@ Example:
 Take a look at your [hotspot]`pom.xml`.
 ```
 
-To reference a few lines of code, use `[hotspot=start-finish]` before a backticked word. Where start and finish are the line numbers of the code file.
+To reference a few lines of code, use `[hotspot=uniqueTagName]` before a backticked word. Where uniqueTagName is a defined in the file that the hotspot is referencing.
 Example:
 ```
-The [hotspot=33-36]`list()` methods lists the contents of the bucket.
+The [hotspot=uniqueTagName]`list()` methods lists the contents of the bucket.
 ```
 
-To reference a few lines of code that are non-consecutive, use `[hotspot=start-finish hotspot=start-finish..]` before a backticked word.
+Tag names must be unique within the file that they are referencing and the syntax for tagging a syntax of code would be a comment in the language of the file in the following format:
+
+```
+Code or comments that will not be highlighted
+
+// tag::uniqueTagName[]
+
+hot spotted code 
+
+// end::uniqueTagName[]
+```
+
+This is an example for a java file:
+
+```
+    @BeforeClass
+    public static void oneTimeSetup() {
+        String invServPort = System.getProperty("inv.http.port");
+        String sysServPort = System.getProperty("sys.http.port");
+
+        // tag::systemServiceIp[]
+        systemServiceIp = System.getProperty("system.ip");
+        // end::systemServiceIp[]
+
+        invUrl = "http://localhost" + ":" + invServPort + "/inventory/systems/";
+        sysUrl = "http://localhost" + ":" + sysServPort + "/system/properties/";
+    }
+```
+
+and an example for a Dockerfile:
+
+```
+# tag::from[]
+FROM open-liberty
+# end::from[]
+
+# tag::add[]
+ADD --chown=1001:0 target/*.tar.gz /opt/ol
+# end::add[]
+```
+
+To hide sections of code (such as copyright), use `hide_tags=..` in the `code_column` role when including the file: 
+
+```
+server.xml
+[source, xml, linenums, role='code_column hide_tags=preflight-config']
+----
+include::finish/src/main/liberty/config/server.xml[]
+----
+```
+
+To reference a few lines of code that are non-consecutive, use `[hotspot=uniqueTagName hotspot=uniqueTagName..]` before a backticked word.
 Example:
 ```
-The [hotspot=1 hotspot=4 hotspot=7]`@Test` annotation indicates which methods are tests.
+The [hotspot=uniqueTagName hotspot=uniqueTagName hotspot=uniqueTagName]`@Test` annotation indicates which methods are tests.
 ```
 
 If there are multiple files in one subsection, you have to specify which file you are referring to when hotspotting. Use `file=x` where `x` is the priority in which the file was included in the subsection starting at 0.
