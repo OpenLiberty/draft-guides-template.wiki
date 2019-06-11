@@ -212,7 +212,7 @@ Example:
 Take a look at your [hotspot]`pom.xml`.
 ```
 
-To reference a few lines of code, use `[hotspot=uniqueTagName]` before a backticked word. Where uniqueTagName is a defined in the file that the hotspot is referencing.
+To reference a few lines of code, use `[hotspot=uniqueTagName]` before a backticked word, where `uniqueTagName` is a defined in the file that the hotspot is referencing.
 Example:
 ```
 The [hotspot=uniqueTagName]`list()` methods lists the contents of the bucket.
