@@ -14,6 +14,8 @@
 
 `:page-releasedate: 2018-05-14`
 * The page release date provides the date when the guide is published. The format is YYYY-MM-DD.
+* If you are not certain about the page release date yet, please keep the default date that comes with the template. 
+* **Do not replace the date with YYYY-MM-DD.**
 
 `:page-tags: ['MicroProfile', 'Maven', 'Java EE', 'Gradle']`
 * The page-tags must be one of the following tags: [MicroProfile, Maven, Docker, Kubernetes, Gradle, Java EE], please provide relevant tags for your guide.
