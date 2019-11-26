@@ -226,7 +226,7 @@ include::finish/src/main/java/io/openliberty/guides/inventory/Filename3[]
 ----
 ```
 
-You need to do the specify `file=1` to use Filename2 in the action arrow:
+You need to specify `file=1` to use Filename2 in the action arrow:
 
 ```
 [role="code_command file=1", subs="quotes"] 
