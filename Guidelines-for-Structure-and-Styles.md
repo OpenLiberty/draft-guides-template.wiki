@@ -203,6 +203,39 @@ include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
 On the site, it would look like:
 ![](https://user-images.githubusercontent.com/18709242/55078428-876ae680-5070-11e9-8399-078d6b97910b.png)
 
+When you hover over on a "Create"/"Replace"/"Update" action arrow, the codepane should display the corresponding file that is being mentioned in the action arrow. If you include multiple files in the same section, the action arrows might not point to the correct file. So, you need to specify which file in the "code_command" role for the action arrow.
+
+For example, if you included 3 files in the same section:
+```
+Filename1
+[source, Java, linenums, role='code_column hide_tags=copyright']
+----
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename1[]
+----
+
+Filename2
+[source, Java, linenums, role='code_column hide_tags=copyright']
+----
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename2[]
+----
+
+Filename3
+[source, Java, linenums, role='code_column hide_tags=copyright']
+----
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename3[]
+----
+```
+
+You need to do the specify `file=1` to use Filename2 in the action arrow:
+
+```
+[role="code_command file=1", subs="quotes"] 
+---- 
+#Replace this `Filename2` class.#
+`src/main/.../Filename2`
+----
+```
+
 ## Hotspots
 Hotspots are used to highlight parts of the code when describing the code to readers and also for referencing code files. 
 
