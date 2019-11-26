@@ -79,18 +79,18 @@ There are two types of guides: single pane and multipane. Single pane guides are
 The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands are included as a code column. You must also include `linenums` in order for the code column to appear. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
 ```
 Filename
-[source, Java, linenums, role='code_column'] 
+[source, Java, linenums, role='code_column hide_tags=copyright'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
 ---- 
 ```
 
 Example:
 ```
 InventoryManager.java
-[source, Java, linenums, role='code_column']
+[source, Java, linenums, role='code_column hide_tags=copyright']
 ----
-include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[tags=**;!copyright;]
+include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[]
 ----
 ```
 On the site, it would look like:
@@ -131,9 +131,9 @@ The format to ask readers to create a file is the following:
 ---- 
 
 Filename 
-[source, Java, linenums, role='code_column'] 
+[source, Java, linenums, role='code_column hide_tags=copyright'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
 ---- 
 ```
 - or if your file isn't a Java class:
@@ -147,7 +147,7 @@ include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!
 Filename 
 [source, XML, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/.../Filename[tags=**;]
+include::finish/src/main/.../Filename[]
 
 ---- 
 ```
@@ -167,9 +167,9 @@ The format to ask readers to replace a file is the following:
 ---- 
 
 Filename 
-[source, Java, linenums, role='code_column'] 
+[source, Java, linenums, role='code_column hide_tags=copyright'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
 ---- 
 ```
 
@@ -194,9 +194,9 @@ The format to ask readers to update a file is the following:
 Specific instructions on how to update the file with [hotspot=1-2]`sections` hotspotted.
 
 Filename 
-[source, Java, linenums, role='code_column'] 
+[source, Java, linenums, role='code_column hide_tags=copyright'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
 ---- 
 ```
 
@@ -263,7 +263,7 @@ To hide sections of code (such as copyright), use `hide_tags=..` in the `code_co
 
 ```
 server.xml
-[source, xml, linenums, role='code_column hide_tags=preflight-config']
+[source, xml, linenums, role='code_column hide_tags=tagToHide1,tagToHide2,tagToHide3']
 ----
 include::finish/src/main/liberty/config/server.xml[]
 ----
@@ -281,15 +281,15 @@ Example:
 The [hotspot=12-35 file=0]`Filename` class communicates with [hotspot=12-48 file=1]`Filename2` class.
 
 Filename 
-[source, Java, linenums, role='code_column'] 
+[source, Java, linenums, role='code_column hide_tags=copyright'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
 ---- 
 
 Filename2
-[source, Java, linenums, role='code_column'] 
+[source, Java, linenums, role='code_column hide_tags=copyright'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
 ---- 
 ```
 
@@ -455,7 +455,7 @@ finish
                     └── openliberty
                         └── guides
                             └── inventory
-                                └── EndpointTest.java
+                                └── EndpointIT.java
 ```
 
 - Create the main build file, such as a `pom.xml` file or a `gradle.build` file, in the root of the `finish` directory.
@@ -513,7 +513,7 @@ Example:
 ```
 int expected = 3;
 int actual = <your code>;
-assertEquals("Message here", expected, actual);
+assertEquals(expected, actual, "Message here");
 ```
 
 # Formatting
