@@ -79,18 +79,18 @@ There are two types of guides: single pane and multipane. Single pane guides are
 The code column indicates files that will show in the right pane of the guide. Any files that are mentioned in hotspots or code commands are included as a code column. You must also include `linenums` in order for the code column to appear. There should not be any code in the middle panel of the guide. The general format of including a file in the right pane is:
 ```
 Filename
-[source, Java, linenums, role='code_column hide_tags=copyright'] 
+[source, Java, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 ---- 
 ```
 
 Example:
 ```
 InventoryManager.java
-[source, Java, linenums, role='code_column hide_tags=copyright']
+[source, Java, linenums, role='code_column']
 ----
-include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[]
+include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[tags=**;!copyright;]
 ----
 ```
 On the site, it would look like:
@@ -131,9 +131,9 @@ The format to ask readers to create a file is the following:
 ---- 
 
 Filename 
-[source, Java, linenums, role='code_column hide_tags=copyright'] 
+[source, Java, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 ---- 
 ```
 - or if your file isn't a Java class:
@@ -167,9 +167,9 @@ The format to ask readers to replace a file is the following:
 ---- 
 
 Filename 
-[source, Java, linenums, role='code_column hide_tags=copyright'] 
+[source, Java, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 ---- 
 ```
 
@@ -194,9 +194,9 @@ The format to ask readers to update a file is the following:
 Specific instructions on how to update the file with [hotspot=1-2]`sections` hotspotted.
 
 Filename 
-[source, Java, linenums, role='code_column hide_tags=copyright'] 
+[source, Java, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 ---- 
 ```
 
@@ -208,21 +208,21 @@ When you hover over on a "Create"/"Replace"/"Update" action arrow, the codepane 
 For example, if you included 3 files in the same section:
 ```
 Filename0
-[source, Java, linenums, role='code_column hide_tags=copyright']
+[source, Java, linenums, role='code_column']
 ----
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename0[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename0[tags=**;!copyright;]
 ----
 
 Filename1
-[source, Java, linenums, role='code_column hide_tags=copyright']
+[source, Java, linenums, role='code_column']
 ----
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename1[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename1[tags=**;!copyright;]
 ----
 
 Filename2
-[source, Java, linenums, role='code_column hide_tags=copyright']
+[source, Java, linenums, role='code_column']
 ----
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename2[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename2[tags=**;!copyright;]
 ----
 ```
 
@@ -292,13 +292,13 @@ ADD --chown=1001:0 target/*.tar.gz /opt/ol
 # end::add[]
 ```
 
-To hide sections of code (such as copyright), use `hide_tags=..` in the `code_column` role when including the file: 
+To hide sections of code (such as copyright), add the `[tags=**;!copyright;]` annotation at the end of the file inclusion as shown: 
 
 ```
 server.xml
-[source, xml, linenums, role='code_column hide_tags=tagToHide1,tagToHide2,tagToHide3']
+[source, xml, linenums, role='code_column']
 ----
-include::finish/src/main/liberty/config/server.xml[]
+include::finish/src/main/liberty/config/server.xml[tags=**;!copyright;]
 ----
 ```
 
@@ -311,18 +311,18 @@ The [hotspot=uniqueTagName hotspot=uniqueTagName hotspot=uniqueTagName]`@Test` a
 If there are multiple files in one subsection, you have to specify which file you are referring to when hotspotting. Use `file=x` where `x` is the priority in which the file was included in the subsection starting at 0.
 Example:
 ```
-The [hotspot=12-35 file=0]`Filename` class communicates with [hotspot=12-48 file=1]`Filename2` class.
+The [hotspot=12-35 file=0]`Filename0` class communicates with [hotspot=12-48 file=1]`Filename1` class.
 
-Filename 
-[source, Java, linenums, role='code_column hide_tags=copyright'] 
+Filename0
+[source, Java, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 ---- 
 
-Filename2
-[source, Java, linenums, role='code_column hide_tags=copyright'] 
+Filename1
+[source, Java, linenums, role='code_column'] 
 ---- 
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename[]
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename[tags=**;!copyright;]
 ---- 
 ```
 
