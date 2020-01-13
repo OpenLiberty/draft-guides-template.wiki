@@ -185,13 +185,13 @@ https://openliberty.io/guides/microprofile-opentracing.html#enabling-explicit-di
 
 The format to ask readers to update a file is the following:
 ```
-[role="code_command hotspot=1-2", subs="quotes"] 
+[role="code_command hotspot=sections", subs="quotes"] 
 ---- 
 #Update this `Filename` class.#
 `src/main/.../Filename`
 ---- 
 [role="edit_command_text"]
-Specific instructions on how to update the file with [hotspot=1-2]`sections` hotspotted.
+Specific instructions on how to update the file with [hotspot=sections]`sections` hotspotted.
 
 Filename 
 [source, Java, linenums, role='code_column'] 
@@ -311,7 +311,7 @@ The [hotspot=uniqueTagName hotspot=uniqueTagName hotspot=uniqueTagName]`@Test` a
 If there are multiple files in one subsection, you have to specify which file you are referring to when hotspotting. Use `file=x` where `x` is the priority in which the file was included in the subsection starting at 0.
 Example:
 ```
-The [hotspot=12-35 file=0]`Filename0` class communicates with [hotspot=12-48 file=1]`Filename1` class.
+The [hotspot=uniqueTagName file=0]`Filename0` class communicates with [hotspot=uniqueTagName file=1]`Filename1` class.
 
 Filename0
 [source, Java, linenums, role='code_column'] 
