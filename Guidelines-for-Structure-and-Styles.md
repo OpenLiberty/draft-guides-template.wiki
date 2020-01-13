@@ -207,6 +207,12 @@ When you hover over on a "Create"/"Replace"/"Update" action arrow, the codepane 
 
 For example, if you included 3 files in the same section:
 ```
+Filename0
+[source, Java, linenums, role='code_column hide_tags=copyright']
+----
+include::finish/src/main/java/io/openliberty/guides/inventory/Filename0[]
+----
+
 Filename1
 [source, Java, linenums, role='code_column hide_tags=copyright']
 ----
@@ -218,21 +224,15 @@ Filename2
 ----
 include::finish/src/main/java/io/openliberty/guides/inventory/Filename2[]
 ----
-
-Filename3
-[source, Java, linenums, role='code_column hide_tags=copyright']
-----
-include::finish/src/main/java/io/openliberty/guides/inventory/Filename3[]
-----
 ```
 
-You need to specify `file=1` to use Filename2 in the action arrow:
+You need to specify `file=1` to use Filename1 in the action arrow:
 
 ```
 [role="code_command file=1", subs="quotes"] 
 ---- 
-#Replace this `Filename2` class.#
-`src/main/.../Filename2`
+#Replace this `Filename1` class.#
+`src/main/.../Filename1`
 ----
 ```
 
