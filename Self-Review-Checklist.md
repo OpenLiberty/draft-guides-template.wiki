@@ -18,6 +18,7 @@ Instructional review
 - [ ] Is the guide consistent with the template in the `drafts-guides-template` and other guides?
 - [ ] Can the guide build/render properly to HTML format as intended? (contents, headings, paragraphs, code snippets, outputs)
 - [ ] Are the guide page properties defined correctly? e.g. `page-duration`, `page-releasedate`, `page-description`, `page-related-guides`
+- [ ] Did you add your guide's project id to the desired subcategory in [guide_categories.json](https://github.com/OpenLiberty/guides-common/blob/master/guide_categories.json)?
 - [ ] Did you add your guide's project id to the desired tags in [guide_tags.json](https://github.com/OpenLiberty/guides-common/blob/master/guide_tags.json)?
 
 Language review
