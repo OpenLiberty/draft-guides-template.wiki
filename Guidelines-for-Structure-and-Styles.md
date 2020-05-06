@@ -333,7 +333,9 @@ On the site, it would look like:
 If there are any commands that you want to ask the reader to run in the command prompt, include them in the following format:
 ```
 [role='command']
+----
 command
+----
 ```
 Example:
 ```
