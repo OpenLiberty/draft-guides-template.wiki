@@ -187,7 +187,7 @@ https://openliberty.io/guides/microprofile-opentracing.html#enabling-explicit-di
 
 The format to ask readers to update a file is the following:
 ```
-[role="code_command hotspot=sections", subs="quotes"] 
+[role="code_command", subs="quotes"] 
 ---- 
 #Update this `Filename` class.#
 `src/main/.../Filename`
@@ -237,6 +237,19 @@ You need to specify `file=1` to use Filename1 in the action arrow:
 `src/main/.../Filename1`
 ----
 ```
+
+When you click on a "Create"/"Replace"/"Update" action arrow, and want the 
+codepane on the right to automatically redirect to the file that the action arrow is talking about,
+you need to add `hotspot` inside the `role="code_command"`:
+
+```
+[role="code_command hotspot file=0", subs="quotes"] 
+---- 
+#Create this `Filename` class.#
+`src/main/.../Filename`
+---- 
+```
+ 
 
 ## Hotspots
 Hotspots are used to highlight parts of the code when describing the code to readers and also for referencing code files. 
