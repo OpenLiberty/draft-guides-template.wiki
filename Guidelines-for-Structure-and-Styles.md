@@ -93,6 +93,8 @@ InventoryManager.java
 include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[]
 ----
 ```
+Code highlighting supporting the following file formats: `Java`, `xml`, `yaml`, and `text`
+
 On the site, it would look like:
 
 ![](https://user-images.githubusercontent.com/18709242/55076786-aebfb480-506c-11e9-8d65-845e639dac26.png)
