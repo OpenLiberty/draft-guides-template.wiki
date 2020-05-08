@@ -93,7 +93,7 @@ InventoryManager.java
 include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[]
 ----
 ```
-Code highlighting supporting the following file formats: `Java`, `xml`, `yaml`, `properties`, `gradle`, `groovy`, and `text`.
+Code highlighting supporting the following file formats: `java`, `json`, `xml`, `yaml`, `properties`, `gradle`, `groovy`, and `text`.
 
 On the site, it would look like:
 
