@@ -13,7 +13,7 @@ Follow these guidelines to write concise, well-organized guides.
 
   - [Commands](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#commands)
 
-  - [OS-Specific Tabs](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#os-specific-commands)
+  - [OS-Specific Tabs](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#os-specific-tabs)
 
 - [XML Elements](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#xml-elements)
 - [Listing Blocks](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#listing-blocks)
