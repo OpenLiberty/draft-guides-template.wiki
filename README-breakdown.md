@@ -17,9 +17,6 @@
 * If you are not certain about the page release date yet, please keep the default date that comes with the template. 
 * **Do not replace the date with YYYY-MM-DD.**
 
-`:page-tags: ['MicroProfile', 'Maven', 'Java EE', 'Gradle']`
-* The page-tags must be one of the following tags: [MicroProfile, Maven, Docker, Kubernetes, Gradle, Java EE], please provide relevant tags for your guide.
-
 `:page-related-guides: ['cdi-intro', 'rest-intro']`
 * The page related guides must be specifies with the unique name of the guide that is used in the permalink.
 
@@ -48,3 +45,13 @@
 `:guide-author: Open Liberty`
 * The default of the author value is Open Liberty but if you are a non-IBM contributor you would put your name here.
 
+### Deprecated
+
+`:page-tags: ['MicroProfile', 'Maven', 'Java EE', 'Gradle']`
+* The page-tags must be one of the following tags: [MicroProfile, Maven, Docker, Kubernetes, Gradle, Java EE], please provide relevant tags for your guide.
+
+---
+The **new way** to add page tags to the guide is by adding it as a JSON object in the [guide_tags.json](https://github.com/OpenLiberty/guides-common/blob/master/guide_tags.json) file.
+
+---
+Lastly, when publishing the guide, it must be added to the [guide_categories.json](https://github.com/OpenLiberty/guides-common/blob/master/guide_categories.json) file.
