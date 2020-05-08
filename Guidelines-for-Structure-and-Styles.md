@@ -13,6 +13,8 @@ Follow these guidelines to write concise, well-organized guides.
 
   - [Commands](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#commands)
 
+  - [OS-Specific Tabs](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#os-specific-commands)
+
 - [XML Elements](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#xml-elements)
 - [Listing Blocks](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#listing-blocks)
 - [Project Structure](https://github.com/OpenLiberty/draft-guides-template/wiki/Guidelines-for-Structure-and-Styles#project-structure)
@@ -93,7 +95,7 @@ InventoryManager.java
 include::finish/src/main/java/io/openliberty/guides/inventory/InventoryManager.java[]
 ----
 ```
-Code highlighting supporting the following file formats: `java`, `json`, `xml`, `yaml`, `properties`, `gradle`, `groovy`, and `text`.
+Code highlighting supporting the following file formats: `Java`, `xml`, `yaml`, `properties`, `gradle`, `groovy`, and `text`.
 
 On the site, it would look like:
 
@@ -398,6 +400,35 @@ or
 ```
 URL[^]
 ```
+
+## OS Specific Tabs
+You can define OS-specific tabs in the guide when your application requires OS-specific commands on the OS it is being ran on.
+
+Example:
+```
+[.tab_content.windows_section]
+--
+[role='command']
+----
+cd start 
+mvnw.cmd package
+----
+--
+```
+
+OS that share the same commands can also be combined and defined as follows: 
+```
+[.tab_content.mac_section.linux_section]
+--
+[role='command']
+----
+cd start
+./mvnw package
+----
+--
+```
+
+On the site, it looks like:
 
 
 # Listing Blocks 
