@@ -372,6 +372,12 @@ include::{common-includes}/gitclone.adoc[]
 On the site, it would look like:
 ![](https://user-images.githubusercontent.com/18709242/55085820-af147b80-507d-11e9-985d-6e20cc2a1d54.png)
 
+### Some Tips:
+
+- Use **$(cmd)** instead of 'cmd' Windows does not support command substitutions at this moment.
+- For instructions that require the user to view the header of a webpage, ask the user to use the curl command instead of Postman. For Windows users who don't have curl, ask them to use the web-based tool `Postwoman.io`, which has the same functionality as Postman, but does not require an installed client which deters users.
+
+
 # XML Elements
 Any mentions of xml elements should be updated to the format below:
 ```
