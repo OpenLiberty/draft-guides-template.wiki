@@ -379,9 +379,9 @@ On the site, it would look like:
 
 
 # XML Elements
-Any mentions of xml elements should be updated to the format below:
+Any mentions of xml elements should be updated to the format below (no triangular brackets):
 ```
-This `<element/>` does so on...
+This `element` does so on...
 ```
 
 ## Links
