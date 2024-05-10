@@ -48,7 +48,7 @@
 ### Deprecated
 
 `:page-tags: ['MicroProfile', 'Maven', 'Java EE', 'Gradle']`
-* The page-tags must be one of the following tags: [MicroProfile, Maven, Docker, Kubernetes, Gradle, Java EE], please provide relevant tags for your guide.
+* The page-tags must be one of the following tags: `[microprofile, maven, docker, kubernetes, gradle, jakartaee]`, please provide relevant tags for your guide.
 
 ---
 The **new way** to add page tags to the guide is by adding it as a JSON object in the [guide_tags.json](https://github.com/OpenLiberty/guides-common/blob/master/guide_tags.json) file.
