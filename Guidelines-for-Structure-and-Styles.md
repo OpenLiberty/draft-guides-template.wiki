@@ -182,6 +182,8 @@ On the site, it would look like:
 
 3. **Update**
 
+_Note: It is not recommended because users will easily make mistake. Instead, use Replace._
+
 We ask users to update a file when there are minor changes introduced to an existing file and when they might need change certain lines of code multiple times and we don't want to include multiple versions of the file in the guide. This action arrow will be able to highlight lines of code in the file that the reader is updating and will include a text section below it that gives the details on the exact changes the reader will be making.
 
 For example in the opentracing guide, we ask users to disable and enable Tracing on a method:
